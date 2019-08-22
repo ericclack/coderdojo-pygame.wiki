@@ -18,4 +18,6 @@ screen.draw.text("Hello", (100, 100))
 
 ## Hard challenges:
 
-5. The way the ball bounces on the bat makes it impossible to direct the ball. Change it so that the ball's angle of bounce is determined by where you hit it -- e.g. in the middle it straight up the screen. 
+5. Add levels and lives. Think about what happens in the next level, how's the game harder or different in each level?
+
+6. The way the ball bounces on the bat makes it impossible to direct the ball. Change it so that the ball's angle of bounce is determined by where you hit it -- e.g. in the middle it straight up the screen. 
